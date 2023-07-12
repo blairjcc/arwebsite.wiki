@@ -2,8 +2,15 @@
 Create a simple AR based website
 
 ## Steps to Complete
-1. Understand how websites work
-2. Understand how AR works
+### Understand how websites work
+* What you see is not what developers create
+* Each portion (HTML, CSS, JavaScript) have a specific task
+
+### Understand how AR works
+* Takes something fake and brings it into the real world
+* Most often done using either images, markers or location
+
+
 3. Grab our image and 3D Model
 4. Create our image trackers
 5. Create our web page
