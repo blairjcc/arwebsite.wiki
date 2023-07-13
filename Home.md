@@ -5,10 +5,12 @@ Create a simple AR based website
 ### Understand how websites work
 * What you see is not what developers create
 * Each portion (HTML, CSS, JavaScript) have a specific task
+[Adobe Color Picker] (https://color.adobe.com/create/color-wheel)
 
 ### Understand how AR works
 * Takes something fake and brings it into the real world
 * Most often done using either images, markers or location
+[QR Code Generator] (https://www.the-qrcode-generator.com/)
 
 ## Steps to Complete
 1. Image based AR. We will use an image with markers to display a 3D model into the world
