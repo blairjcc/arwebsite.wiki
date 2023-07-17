@@ -31,3 +31,4 @@ Create a simple AR based website
 * [BeatOven AI Music](https://www.beatoven.ai)
 * [BeatBot](https://beatbot.fm) Music from a text prompt
 
+[HTML Named Colors](https://www.w3schools.com/colors/colors_names.asp)
