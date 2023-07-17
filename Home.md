@@ -19,5 +19,14 @@ Create a simple AR based website
 4. Add trackers to our image: [NFT Marker Creator](https://carnaux.github.io/NFT-Marker-Creator/#/)
 5. Create our web page: [CodePen] (https://codepen.io/)
 6. View our stunning masterpiece (or cry depending on the outcome)
-  
-  
+
+## Tools
+### Code Generators
+[ChatGPT](https://www.cgtrader.com/3d-models?file_types%5B%5D=117&free=1&page=1)
+### Media Generators
+[Instant Art](https://instantart.io)
+[DreamStudio AI](https://dreamstudio.ai/generate)
+[Bing Studio](https://www.bing.com/create) - requires MS account
+[BeatOven AI Music](https://www.beatoven.ai)
+[BeatBot](https://beatbot.fm) Music from a text prompt
+
