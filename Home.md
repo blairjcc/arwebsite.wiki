@@ -22,11 +22,12 @@ Create a simple AR based website
 
 ## Tools
 ### Code Generators
-[ChatGPT](https://www.cgtrader.com/3d-models?file_types%5B%5D=117&free=1&page=1)
+* [ChatGPT](https://www.cgtrader.com/3d-models?file_types%5B%5D=117&free=1&page=1)
 ### Media Generators
-[Instant Art](https://instantart.io)
-[DreamStudio AI](https://dreamstudio.ai/generate)
-[Bing Studio](https://www.bing.com/create) - requires MS account
-[BeatOven AI Music](https://www.beatoven.ai)
-[BeatBot](https://beatbot.fm) Music from a text prompt
+* [Instant Art](https://instantart.io)
+* [DreamStudio AI](https://dreamstudio.ai/generate)
+* [Bing Studio](https://www.bing.com/create) - requires MS account
+* [Craiyon AI](https://www.craiyon.com) completely free AI art
+* [BeatOven AI Music](https://www.beatoven.ai)
+* [BeatBot](https://beatbot.fm) Music from a text prompt
 
